@@ -8,7 +8,7 @@ export default defineConfig({
   base: './',
   plugins: [inspectAttr(), react()],
   server: {
-    port: 3001,
+    port: 3000,
   },
   resolve: {
     alias: {
